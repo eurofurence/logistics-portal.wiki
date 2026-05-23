@@ -22,10 +22,6 @@
 ## Types and units
 _Planned_
 
-***
-
-# Codes
-Currently, in development
 
 ***
 
