@@ -47,11 +47,6 @@ This wiki page documents the custom Artisan commands available in the Logistics 
 **Usage:** `php artisan backup:delete-s3-backups`
 **Details:** Prompts for confirmation and then deletes all files located in the `/{app_name}` directory on S3.
 
-### `s3:delete-files`
-**Description:** Delete specific files from S3 storage.
-**Usage:** `php artisan s3:delete-files`
-**Details:** Currently, the files to be deleted are hardcoded within the command's `handle()` method.
-
 ---
 
 ## Cleanups & Maintenance
